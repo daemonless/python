@@ -32,7 +32,7 @@ Python is an interpreted object-oriented programming language, and is often comp
 | `315-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64
-**User:** `root` (UID/GID via PUID/PGID, defaults to 1000:1000)
+**User:** `root` — the service process stays root by design, not dropped to `bsd`
 **Base:** FreeBSD 15.1
 
 ---

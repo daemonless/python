@@ -1,11 +1,11 @@
 {
-  "generated": "2026-10-25T10:02:36Z",
+  "generated": "2026-11-04T11:08:58Z",
   "image": "python",
   "tags": {
     "2-pkg-latest": {
       "app_version": "2_3",
       "arch": "amd64",
-      "generated": "2026-10-25T10:01:23Z",
+      "generated": "2026-11-04T11:07:59Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -189,7 +189,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p5"
+            "version": "15.1p6"
           },
           {
             "licenses": [
@@ -252,14 +252,14 @@
               "MIT"
             ],
             "name": "brotli",
-            "version": "1.2.0,1"
+            "version": "1.2.1,1"
           },
           {
             "licenses": [
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.131"
+            "version": "3.132"
           },
           {
             "licenses": [
@@ -465,7 +465,7 @@
     "27-pkg-latest": {
       "app_version": "2.7.18_5",
       "arch": "amd64",
-      "generated": "2026-10-25T10:01:34Z",
+      "generated": "2026-11-04T11:07:37Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -649,7 +649,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p5"
+            "version": "15.1p6"
           },
           {
             "licenses": [
@@ -712,14 +712,14 @@
               "MIT"
             ],
             "name": "brotli",
-            "version": "1.2.0,1"
+            "version": "1.2.1,1"
           },
           {
             "licenses": [
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.131"
+            "version": "3.132"
           },
           {
             "licenses": [
@@ -921,7 +921,7 @@
     "3-pkg-latest": {
       "app_version": "3_4",
       "arch": "amd64",
-      "generated": "2026-10-25T10:01:55Z",
+      "generated": "2026-11-04T11:08:01Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1105,7 +1105,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p5"
+            "version": "15.1p6"
           },
           {
             "licenses": [
@@ -1168,7 +1168,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.131"
+            "version": "3.132"
           },
           {
             "licenses": [
@@ -1277,7 +1277,7 @@
     "311-pkg-latest": {
       "app_version": "3.11.17",
       "arch": "amd64",
-      "generated": "2026-10-25T10:00:45Z",
+      "generated": "2026-11-04T11:07:50Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1461,7 +1461,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p5"
+            "version": "15.1p6"
           },
           {
             "licenses": [
@@ -1524,7 +1524,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.131"
+            "version": "3.132"
           },
           {
             "licenses": [
@@ -1629,7 +1629,7 @@
     "312-pkg-latest": {
       "app_version": "3.12.15",
       "arch": "amd64",
-      "generated": "2026-10-25T10:01:02Z",
+      "generated": "2026-11-04T11:07:46Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1813,7 +1813,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p5"
+            "version": "15.1p6"
           },
           {
             "licenses": [
@@ -1876,7 +1876,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.131"
+            "version": "3.132"
           },
           {
             "licenses": [
@@ -1981,7 +1981,7 @@
     "313-pkg-latest": {
       "app_version": "3.13.16",
       "arch": "amd64",
-      "generated": "2026-10-25T10:00:52Z",
+      "generated": "2026-11-04T11:08:19Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2165,7 +2165,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p5"
+            "version": "15.1p6"
           },
           {
             "licenses": [
@@ -2228,7 +2228,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.131"
+            "version": "3.132"
           },
           {
             "licenses": [
@@ -2333,7 +2333,7 @@
     "313t-pkg-latest": {
       "app_version": "3.13.16",
       "arch": "amd64",
-      "generated": "2026-10-25T10:01:24Z",
+      "generated": "2026-11-04T11:07:58Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2517,7 +2517,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p5"
+            "version": "15.1p6"
           },
           {
             "licenses": [
@@ -2580,7 +2580,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.131"
+            "version": "3.132"
           },
           {
             "licenses": [
@@ -2685,7 +2685,7 @@
     "314-pkg-latest": {
       "app_version": "3.14.8",
       "arch": "amd64",
-      "generated": "2026-10-25T10:01:15Z",
+      "generated": "2026-11-04T11:07:32Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2869,7 +2869,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p5"
+            "version": "15.1p6"
           },
           {
             "licenses": [
@@ -2932,7 +2932,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.131"
+            "version": "3.132"
           },
           {
             "licenses": [
@@ -3053,7 +3053,7 @@
     "314t-pkg-latest": {
       "app_version": "3.14.8",
       "arch": "amd64",
-      "generated": "2026-10-25T10:02:02Z",
+      "generated": "2026-11-04T11:08:03Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3237,7 +3237,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p5"
+            "version": "15.1p6"
           },
           {
             "licenses": [
@@ -3300,7 +3300,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.131"
+            "version": "3.132"
           },
           {
             "licenses": [
@@ -3421,7 +3421,7 @@
     "315-pkg-latest": {
       "app_version": "3.15.0",
       "arch": "amd64",
-      "generated": "2026-10-25T10:01:36Z",
+      "generated": "2026-11-04T11:08:04Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3605,7 +3605,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p5"
+            "version": "15.1p6"
           },
           {
             "licenses": [
@@ -3668,7 +3668,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.131"
+            "version": "3.132"
           },
           {
             "licenses": [
