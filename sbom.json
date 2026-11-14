@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-04T11:08:58Z",
+  "generated": "2026-11-14T22:33:38Z",
   "image": "python",
   "tags": {
     "2-pkg-latest": {
       "app_version": "2_3",
       "arch": "amd64",
-      "generated": "2026-11-04T11:07:59Z",
+      "generated": "2026-11-14T22:31:06Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -266,7 +266,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.9.0"
+            "version": "2.10.0"
           },
           {
             "licenses": [
@@ -380,7 +380,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.0"
           },
           {
             "licenses": [
@@ -465,7 +465,7 @@
     "27-pkg-latest": {
       "app_version": "2.7.18_5",
       "arch": "amd64",
-      "generated": "2026-11-04T11:07:37Z",
+      "generated": "2026-11-14T22:30:23Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -726,7 +726,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.9.0"
+            "version": "2.10.0"
           },
           {
             "licenses": [
@@ -840,7 +840,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.0"
           },
           {
             "licenses": [
@@ -921,7 +921,7 @@
     "3-pkg-latest": {
       "app_version": "3_4",
       "arch": "amd64",
-      "generated": "2026-11-04T11:08:01Z",
+      "generated": "2026-11-14T22:33:03Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1175,7 +1175,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.9.0"
+            "version": "2.10.0"
           },
           {
             "licenses": [
@@ -1225,7 +1225,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.0"
           },
           {
             "name": "python3",
@@ -1236,7 +1236,7 @@
               "PSFL"
             ],
             "name": "python312",
-            "version": "3.12.15"
+            "version": "3.12.16"
           },
           {
             "licenses": [
@@ -1275,9 +1275,9 @@
       }
     },
     "311-pkg-latest": {
-      "app_version": "3.11.17",
+      "app_version": "3.11.18",
       "arch": "amd64",
-      "generated": "2026-11-04T11:07:50Z",
+      "generated": "2026-11-14T22:30:43Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1531,7 +1531,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.9.0"
+            "version": "2.10.0"
           },
           {
             "licenses": [
@@ -1581,14 +1581,14 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.0"
           },
           {
             "licenses": [
               "PSFL"
             ],
             "name": "python311",
-            "version": "3.11.17"
+            "version": "3.11.18"
           },
           {
             "licenses": [
@@ -1627,9 +1627,9 @@
       }
     },
     "312-pkg-latest": {
-      "app_version": "3.12.15",
+      "app_version": "3.12.16",
       "arch": "amd64",
-      "generated": "2026-11-04T11:07:46Z",
+      "generated": "2026-11-14T22:32:58Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1883,7 +1883,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.9.0"
+            "version": "2.10.0"
           },
           {
             "licenses": [
@@ -1933,14 +1933,14 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.0"
           },
           {
             "licenses": [
               "PSFL"
             ],
             "name": "python312",
-            "version": "3.12.15"
+            "version": "3.12.16"
           },
           {
             "licenses": [
@@ -1979,9 +1979,9 @@
       }
     },
     "313-pkg-latest": {
-      "app_version": "3.13.16",
+      "app_version": "3.13.18",
       "arch": "amd64",
-      "generated": "2026-11-04T11:08:19Z",
+      "generated": "2026-11-14T22:30:51Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2235,7 +2235,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.9.0"
+            "version": "2.10.0"
           },
           {
             "licenses": [
@@ -2285,14 +2285,14 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.0"
           },
           {
             "licenses": [
               "PSFL"
             ],
             "name": "python313",
-            "version": "3.13.16"
+            "version": "3.13.18"
           },
           {
             "licenses": [
@@ -2331,9 +2331,9 @@
       }
     },
     "313t-pkg-latest": {
-      "app_version": "3.13.16",
+      "app_version": "3.13.18",
       "arch": "amd64",
-      "generated": "2026-11-04T11:07:58Z",
+      "generated": "2026-11-14T22:30:23Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2587,7 +2587,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.9.0"
+            "version": "2.10.0"
           },
           {
             "licenses": [
@@ -2637,14 +2637,14 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.0"
           },
           {
             "licenses": [
               "PSFL"
             ],
             "name": "python313t",
-            "version": "3.13.16"
+            "version": "3.13.18"
           },
           {
             "licenses": [
@@ -2683,9 +2683,9 @@
       }
     },
     "314-pkg-latest": {
-      "app_version": "3.14.8",
+      "app_version": "3.14.10",
       "arch": "amd64",
-      "generated": "2026-11-04T11:07:32Z",
+      "generated": "2026-11-14T22:30:04Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2939,7 +2939,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.9.0"
+            "version": "2.10.0"
           },
           {
             "licenses": [
@@ -2997,14 +2997,14 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.0"
           },
           {
             "licenses": [
               "PSFL"
             ],
             "name": "python314",
-            "version": "3.14.8"
+            "version": "3.14.10"
           },
           {
             "licenses": [
@@ -3051,9 +3051,9 @@
       }
     },
     "314t-pkg-latest": {
-      "app_version": "3.14.8",
+      "app_version": "3.14.10",
       "arch": "amd64",
-      "generated": "2026-11-04T11:08:03Z",
+      "generated": "2026-11-14T22:30:36Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3307,7 +3307,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.9.0"
+            "version": "2.10.0"
           },
           {
             "licenses": [
@@ -3365,14 +3365,14 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.0"
           },
           {
             "licenses": [
               "PSFL"
             ],
             "name": "python314t",
-            "version": "3.14.8"
+            "version": "3.14.10"
           },
           {
             "licenses": [
@@ -3421,7 +3421,7 @@
     "315-pkg-latest": {
       "app_version": "3.15.0",
       "arch": "amd64",
-      "generated": "2026-11-04T11:08:04Z",
+      "generated": "2026-11-14T22:29:59Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3675,7 +3675,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.9.0"
+            "version": "2.10.0"
           },
           {
             "licenses": [
@@ -3733,7 +3733,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.0"
           },
           {
             "licenses": [
