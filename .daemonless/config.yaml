@@ -6,17 +6,6 @@ build:
       args:
         BASE_VERSION: "15.1-pkg-latest"
       aliases: ["3"]
-    - tag: 2-pkg-latest
-      pkg_name: python2
-      containerfile: Containerfile
-      args:
-        BASE_VERSION: "15.1-pkg-latest"
-      aliases: ["2"]
-    - tag: 27-pkg-latest
-      pkg_name: python27
-      containerfile: Containerfile
-      args:
-        BASE_VERSION: "15.1-pkg-latest"
     - tag: 311-pkg-latest
       pkg_name: python311
       containerfile: Containerfile

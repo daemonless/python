@@ -7,7 +7,7 @@ x-daemonless:
   description: "Python is an interpreted object-oriented programming language, and is often compared to Tcl, Perl or Scheme."
   upstream_url: "https://www.python.org/"
   web_url: "https://www.python.org/"
-  freshports_url: "https://www.freshports.org/lang/python311/"
+  freshports_url: "https://www.freshports.org/lang/python3/"
   user: "root"
   mlock: false
   community: "Discord:https://discord.gg/Kb9tkhecZT"
