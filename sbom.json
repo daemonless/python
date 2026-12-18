@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T10:36:15Z",
+  "generated": "2026-12-18T15:42:02Z",
   "image": "python",
   "tags": {
     "3-pkg-latest": {
@@ -1802,9 +1802,9 @@
       }
     },
     "314-pkg-latest": {
-      "app_version": "3.14.10_1",
+      "app_version": "3.14.11",
       "arch": "amd64",
-      "generated": "2026-12-16T10:34:21Z",
+      "generated": "2026-12-18T15:41:04Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2087,7 +2087,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -2130,7 +2130,7 @@
               "PSFL"
             ],
             "name": "python314",
-            "version": "3.14.10_1"
+            "version": "3.14.11"
           },
           {
             "licenses": [
@@ -2177,9 +2177,9 @@
       }
     },
     "314t-pkg-latest": {
-      "app_version": "3.14.10_1",
+      "app_version": "3.14.11",
       "arch": "amd64",
-      "generated": "2026-12-16T10:34:45Z",
+      "generated": "2026-12-18T15:39:26Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2462,7 +2462,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -2505,7 +2505,7 @@
               "PSFL"
             ],
             "name": "python314t",
-            "version": "3.14.10_1"
+            "version": "3.14.11"
           },
           {
             "licenses": [
@@ -2552,9 +2552,9 @@
       }
     },
     "315-pkg-latest": {
-      "app_version": "3.15.2_1",
+      "app_version": "3.15.3",
       "arch": "amd64",
-      "generated": "2026-12-16T10:34:35Z",
+      "generated": "2026-12-18T15:39:37Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2837,7 +2837,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -2880,7 +2880,7 @@
               "PSFL"
             ],
             "name": "python315",
-            "version": "3.15.2_1"
+            "version": "3.15.3"
           },
           {
             "licenses": [
