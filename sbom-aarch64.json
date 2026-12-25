@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-24T16:38:31Z",
+  "generated": "2026-12-25T12:29:28Z",
   "image": "python",
   "tags": {
     "3-pkg-latest-aarch64": {
       "app_version": "3_4",
       "arch": "aarch64",
-      "generated": "2026-12-24T16:30:00Z",
+      "generated": "2026-12-25T12:21:40Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -288,7 +288,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -368,7 +368,7 @@
     "311-pkg-latest-aarch64": {
       "app_version": "3.11.18_2",
       "arch": "aarch64",
-      "generated": "2026-12-24T16:30:05Z",
+      "generated": "2026-12-25T12:21:45Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -651,7 +651,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -727,7 +727,7 @@
     "312-pkg-latest-aarch64": {
       "app_version": "3.12.16_1",
       "arch": "aarch64",
-      "generated": "2026-12-24T16:30:10Z",
+      "generated": "2026-12-25T12:21:50Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1010,7 +1010,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -1086,7 +1086,7 @@
     "313-pkg-latest-aarch64": {
       "app_version": "3.13.18_1",
       "arch": "aarch64",
-      "generated": "2026-12-24T16:30:15Z",
+      "generated": "2026-12-25T12:21:55Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1369,7 +1369,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -1445,7 +1445,7 @@
     "313t-pkg-latest-aarch64": {
       "app_version": "3.13.18_1",
       "arch": "aarch64",
-      "generated": "2026-12-24T16:30:19Z",
+      "generated": "2026-12-25T12:22:00Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1728,7 +1728,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -1802,9 +1802,9 @@
       }
     },
     "314-pkg-latest-aarch64": {
-      "app_version": "3.14.10_1",
+      "app_version": "3.14.11",
       "arch": "aarch64",
-      "generated": "2026-12-24T16:30:25Z",
+      "generated": "2026-12-25T12:22:05Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2087,7 +2087,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -2130,7 +2130,7 @@
               "PSFL"
             ],
             "name": "python314",
-            "version": "3.14.10_1"
+            "version": "3.14.11"
           },
           {
             "licenses": [
@@ -2177,9 +2177,9 @@
       }
     },
     "314t-pkg-latest-aarch64": {
-      "app_version": "3.14.10_1",
+      "app_version": "3.14.11",
       "arch": "aarch64",
-      "generated": "2026-12-24T16:30:29Z",
+      "generated": "2026-12-25T12:22:10Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2462,7 +2462,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -2505,7 +2505,7 @@
               "PSFL"
             ],
             "name": "python314t",
-            "version": "3.14.10_1"
+            "version": "3.14.11"
           },
           {
             "licenses": [
@@ -2552,9 +2552,9 @@
       }
     },
     "315-pkg-latest-aarch64": {
-      "app_version": "3.15.2_1",
+      "app_version": "3.15.3",
       "arch": "aarch64",
-      "generated": "2026-12-24T16:30:35Z",
+      "generated": "2026-12-25T12:22:15Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2837,7 +2837,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -2880,7 +2880,7 @@
               "PSFL"
             ],
             "name": "python315",
-            "version": "3.15.2_1"
+            "version": "3.15.3"
           },
           {
             "licenses": [
