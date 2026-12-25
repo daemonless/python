@@ -4,7 +4,7 @@
 # Source: Containerfile.j2
 # --------------------------------------------------------------------------
 
-ARG BASE_VERSION=15.1-pkg-latest
+ARG BASE_VERSION=15-pkg-latest
 FROM ghcr.io/daemonless/base-core:${BASE_VERSION}
 
 ARG PKG_NAME
@@ -22,8 +22,10 @@ LABEL org.opencontainers.image.title="Python" \
 
 # Install dependencies
 RUN pkg update && \
+    pkg upgrade -y && \
     pkg install -y ${PKG_NAME} && \
     mkdir -p /app && \
     pkg query %v ${PKG_NAME} > /app/version && \
     pkg clean -ay && \
-    rm -rf /var/cache/pkg/* /var/db/pkg/repos/*
+    rm -rf /var/cache/pkg/* /var/db/pkg/repos/* /var/db/pkg/repo-*.sqlite \
+      /etc/hosts.pkgnew /etc/resolv.conf.pkgnew

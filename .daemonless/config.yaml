@@ -7,42 +7,42 @@ build:
       pkg_name: python3
       containerfile: Containerfile
       args:
-        BASE_VERSION: "15.1-pkg-latest"
+        BASE_VERSION: "15-pkg-latest"
       aliases: ["3"]
     - tag: 311-pkg-latest
       pkg_name: python311
       containerfile: Containerfile
       args:
-        BASE_VERSION: "15.1-pkg-latest"
+        BASE_VERSION: "15-pkg-latest"
     - tag: 312-pkg-latest
       pkg_name: python312
       containerfile: Containerfile
       args:
-        BASE_VERSION: "15.1-pkg-latest"
+        BASE_VERSION: "15-pkg-latest"
       aliases: ["pkg", "pkg-latest"]
     - tag: 313-pkg-latest
       pkg_name: python313
       containerfile: Containerfile
       args:
-        BASE_VERSION: "15.1-pkg-latest"
+        BASE_VERSION: "15-pkg-latest"
     - tag: 313t-pkg-latest
       pkg_name: python313t
       containerfile: Containerfile
       args:
-        BASE_VERSION: "15.1-pkg-latest"
+        BASE_VERSION: "15-pkg-latest"
     - tag: 314-pkg-latest
       pkg_name: python314
       containerfile: Containerfile
       args:
-        BASE_VERSION: "15.1-pkg-latest"
+        BASE_VERSION: "15-pkg-latest"
       aliases: ["latest"]
     - tag: 314t-pkg-latest
       pkg_name: python314t
       containerfile: Containerfile
       args:
-        BASE_VERSION: "15.1-pkg-latest"
+        BASE_VERSION: "15-pkg-latest"
     - tag: 315-pkg-latest
       pkg_name: python315
       containerfile: Containerfile
       args:
-        BASE_VERSION: "15.1-pkg-latest"
+        BASE_VERSION: "15-pkg-latest"
