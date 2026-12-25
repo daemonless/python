@@ -31,7 +31,7 @@ Python is an interpreted object-oriented programming language, and is often comp
 
 **Architectures:** amd64, aarch64
 **User:** `root` — the service process stays root by design, not dropped to `bsd`
-**Base:** FreeBSD 15.1
+**Base:** FreeBSD 15
 
 ---
 
