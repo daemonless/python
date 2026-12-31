@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-27T17:49:04Z",
+  "generated": "2026-12-31T17:14:37Z",
   "image": "python",
   "tags": {
     "3-pkg-latest-amd64": {
       "app_version": "3_4",
       "arch": "amd64",
-      "generated": "2026-12-27T17:46:33Z",
+      "generated": "2026-12-31T17:11:17Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -246,6 +246,20 @@
             ],
             "name": "ca_root_nss",
             "version": "3.135"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "daemonless-tools",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -347,7 +361,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 46,
+        "freebsd": 48,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -355,13 +369,13 @@
         "python": 1,
         "ruby": 0,
         "rust": 0,
-        "total": 47
+        "total": 49
       }
     },
     "311-pkg-latest-amd64": {
       "app_version": "3.11.18_2",
       "arch": "amd64",
-      "generated": "2026-12-27T17:47:36Z",
+      "generated": "2026-12-31T17:11:15Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -602,6 +616,20 @@
             ],
             "name": "ca_root_nss",
             "version": "3.135"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "daemonless-tools",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -699,7 +727,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 45,
+        "freebsd": 47,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -707,13 +735,13 @@
         "python": 1,
         "ruby": 0,
         "rust": 0,
-        "total": 46
+        "total": 48
       }
     },
     "312-pkg-latest-amd64": {
       "app_version": "3.12.16_1",
       "arch": "amd64",
-      "generated": "2026-12-27T17:45:54Z",
+      "generated": "2026-12-31T17:13:53Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -954,6 +982,20 @@
             ],
             "name": "ca_root_nss",
             "version": "3.135"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "daemonless-tools",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -1051,7 +1093,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 45,
+        "freebsd": 47,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -1059,13 +1101,13 @@
         "python": 1,
         "ruby": 0,
         "rust": 0,
-        "total": 46
+        "total": 48
       }
     },
     "313-pkg-latest-amd64": {
       "app_version": "3.13.18_1",
       "arch": "amd64",
-      "generated": "2026-12-27T17:48:26Z",
+      "generated": "2026-12-31T17:11:41Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1306,6 +1348,20 @@
             ],
             "name": "ca_root_nss",
             "version": "3.135"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "daemonless-tools",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -1403,7 +1459,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 45,
+        "freebsd": 47,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -1411,13 +1467,13 @@
         "python": 1,
         "ruby": 0,
         "rust": 0,
-        "total": 46
+        "total": 48
       }
     },
     "313t-pkg-latest-amd64": {
       "app_version": "3.13.18_1",
       "arch": "amd64",
-      "generated": "2026-12-27T17:46:10Z",
+      "generated": "2026-12-31T17:11:58Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1658,6 +1714,20 @@
             ],
             "name": "ca_root_nss",
             "version": "3.135"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "daemonless-tools",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -1755,7 +1825,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 45,
+        "freebsd": 47,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -1763,13 +1833,13 @@
         "python": 1,
         "ruby": 0,
         "rust": 0,
-        "total": 46
+        "total": 48
       }
     },
     "314-pkg-latest-amd64": {
       "app_version": "3.14.11",
       "arch": "amd64",
-      "generated": "2026-12-27T17:45:47Z",
+      "generated": "2026-12-31T17:11:45Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2010,6 +2080,20 @@
             ],
             "name": "ca_root_nss",
             "version": "3.135"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "daemonless-tools",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -2123,7 +2207,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 47,
+        "freebsd": 49,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -2131,13 +2215,13 @@
         "python": 1,
         "ruby": 0,
         "rust": 0,
-        "total": 48
+        "total": 50
       }
     },
     "314t-pkg-latest-amd64": {
       "app_version": "3.14.11",
       "arch": "amd64",
-      "generated": "2026-12-27T17:47:56Z",
+      "generated": "2026-12-31T17:11:12Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2378,6 +2462,20 @@
             ],
             "name": "ca_root_nss",
             "version": "3.135"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "daemonless-tools",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -2491,7 +2589,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 47,
+        "freebsd": 49,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -2499,13 +2597,13 @@
         "python": 1,
         "ruby": 0,
         "rust": 0,
-        "total": 48
+        "total": 50
       }
     },
     "315-pkg-latest-amd64": {
       "app_version": "3.15.3",
       "arch": "amd64",
-      "generated": "2026-12-27T17:45:10Z",
+      "generated": "2026-12-31T17:11:04Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2749,6 +2847,20 @@
           },
           {
             "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "daemonless-tools",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
               "MIT"
             ],
             "name": "expat",
@@ -2859,7 +2971,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 47,
+        "freebsd": 49,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -2867,7 +2979,7 @@
         "python": 1,
         "ruby": 0,
         "rust": 0,
-        "total": 48
+        "total": 50
       }
     }
   }
